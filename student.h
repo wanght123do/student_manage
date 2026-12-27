@@ -11,12 +11,12 @@ private:
 	std::vector<Exam>exams;
 public:
 	Student() = default;
-	Student(std::string name, std::string id, std::string group, int age);
+	Student(std::string n, std::string i, std::string g, int a);
 
 	const std::string& get_id() const;
 	const std::string& get_name() const;
 	const std::string& get_group() const;
-	const int get_age()const;
+	int get_age()const;
 
 	bool set_name(const std::string& n);
 	bool set_group(const std::string& g);
@@ -26,4 +26,5 @@ public:
 	const std::vector<Exam>& get_exams() const;
 
 	void print() const;
+	void print_exams() const;
 };

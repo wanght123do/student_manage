@@ -9,7 +9,7 @@ private:
 
 public:
     Teacher() = default;
-    Teacher(std::string name, std::string subject, std::string id);
+    Teacher(std::string n, std::string s, std::string i);
 
     const std::string& get_name() const;
     const std::string& get_subject() const;

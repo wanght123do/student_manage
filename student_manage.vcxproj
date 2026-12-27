@@ -141,11 +141,15 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="student.cpp" />
+    <ClCompile Include="teacher.cpp" />
+    <ClCompile Include="utils.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="auth.h" />
     <ClInclude Include="examination.h" />
     <ClInclude Include="group.h" />
+    <ClInclude Include="homework.h" />
     <ClInclude Include="manager.h" />
     <ClInclude Include="student.h" />
     <ClInclude Include="teacher.h" />
